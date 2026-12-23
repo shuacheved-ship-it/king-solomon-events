@@ -293,9 +293,9 @@
                 <!-- Short Message -->
                 <div>
                     <label for="message" class="block text-[11px] tracking-[0.22em] uppercase text-gold mb-2">
-                        Message *
+                        Message <span class="text-offWhite/50 normal-case tracking-normal">(Optional)</span>
                     </label>
-                    <textarea id="message" name="message" rows="3" required
+                    <textarea id="message" name="message" rows="3"
                               placeholder="Tell us about your menu preferences or special requests..."
                               class="luxury-input w-full py-3 text-sm sm:text-base font-light resize-none"></textarea>
                 </div>
@@ -370,16 +370,15 @@
             form.addEventListener('submit', (e) => {
                 const fullName = document.getElementById('fullName').value.trim();
                 const contactInfo = document.getElementById('contactInfo').value.trim();
-                const message = document.getElementById('message').value.trim();
 
                 // Reset error state
                 formError.classList.add('hidden');
                 formError.textContent = '';
 
                 // Validate required fields
-                if (!fullName || !contactInfo || !message) {
+                if (!fullName || !contactInfo) {
                     e.preventDefault();
-                    formError.textContent = 'Please complete your name, contact information, and a short message.';
+                    formError.textContent = 'Please complete your name and contact information.';
                     formError.classList.remove('hidden');
                     return;
                 }
