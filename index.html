@@ -112,20 +112,20 @@
                         </linearGradient>
                     </defs>
                     <!-- Left Outer Wing -->
-                    <path d="M28 24 L52 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
-                    <path d="M49 34 L62 78" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <path d="M28 24 L52 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M49 34 L62 78" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
                     <!-- Right Outer Wing -->
-                    <path d="M212 24 L188 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
-                    <path d="M191 34 L178 78" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <path d="M212 24 L188 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M191 34 L178 78" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
                     <!-- Outer Main Peak -->
-                    <path d="M52 106 L120 12 L188 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <path d="M52 106 L120 12 L188 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
                     <!-- Inner Parallel Peak -->
-                    <path d="M74 106 L120 42 L166 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
+                    <path d="M74 106 L120 42 L166 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
                     <!-- Center Solid-Outlined Triangle -->
-                    <path d="M98 106 L120 74 L142 106 Z" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="miter"/>
-                    <!-- Left & Right Base Bars -->
-                    <line x1="48.5" y1="106" x2="77.5" y2="106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt"/>
-                    <line x1="162.5" y1="106" x2="191.5" y2="106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="butt"/>
+                    <path d="M98 106 L120 74 L142 106 Z" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <!-- Left & Right Base Bars (smoothly connected at corners) -->
+                    <path d="M52 106 L74 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M166 106 L188 106" stroke="url(#crownGold)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
                 </svg>
             </div>
 
@@ -149,6 +149,17 @@
                    class="text-offWhite/85 hover:text-gold transition-colors duration-300 text-xs sm:text-sm tracking-[0.14em] uppercase">
                     Shlomo@kingsolomonevents.com
                 </a>
+                <div class="pt-3">
+                    <a href="https://wa.me/19175362289"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2.5 px-6 py-2.5 border-2 border-gold/80 text-gold hover:bg-gold hover:text-slateDark transition-all duration-300 text-[11px] font-medium tracking-[0.22em] uppercase">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2ZM12.05 20.16C10.57 20.16 9.12 19.76 7.85 19.01L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 14.99 3.81 13.47 3.81 11.91C3.81 7.37 7.5 3.67 12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.16 12.05 20.16ZM16.56 13.99C16.31 13.87 15.1 13.27 14.87 13.19C14.65 13.1 14.48 13.06 14.32 13.31C14.15 13.56 13.68 14.11 13.54 14.28C13.39 14.44 13.25 14.46 13 14.34C12.75 14.21 11.95 13.95 11 13.1C10.26 12.44 9.76 11.63 9.61 11.38C9.47 11.13 9.6 11 9.72 10.88C9.83 10.77 9.97 10.59 10.09 10.45C10.22 10.3 10.26 10.2 10.34 10.03C10.42 9.87 10.38 9.72 10.32 9.6C10.26 9.48 9.76 8.26 9.56 7.77C9.36 7.29 9.15 7.36 9 7.35C8.86 7.34 8.69 7.34 8.53 7.34C8.36 7.34 8.1 7.4 7.87 7.65C7.65 7.9 7.01 8.49 7.01 9.71C7.01 10.93 7.89 12.1 8.02 12.27C8.14 12.44 9.76 14.93 12.23 16C12.82 16.25 13.28 16.41 13.64 16.52C14.23 16.71 14.77 16.68 15.19 16.62C15.66 16.55 16.65 16.02 16.85 15.45C17.06 14.87 17.06 14.38 17 14.28C16.93 14.17 16.81 14.11 16.56 13.99Z"/>
+                        </svg>
+                        WhatsApp Chef Zeff
+                    </a>
+                </div>
             </div>
         </div>
 
@@ -170,9 +181,9 @@
 
             <!-- Section Eyebrow -->
             <div class="text-center mb-16 sm:mb-20 reveal">
-                <p class="text-xs tracking-[0.35em] uppercase text-gold font-normal mb-3">Culinary Offerings</p>
+                <p class="text-sm sm:text-base tracking-[0.35em] uppercase text-gold font-normal mb-3">What We Do</p>
                 <h2 class="font-display text-xl sm:text-2xl md:text-3xl tracking-[0.18em] text-offWhite uppercase">
-                    Bespoke Kosher Catering
+                    Private Chef &amp; Event Catering
                 </h2>
             </div>
 
@@ -181,7 +192,6 @@
 
             <!-- Offering 1: Shabbos Catering -->
             <section class="text-center py-8 sm:py-12 reveal">
-                <span class="text-[11px] tracking-[0.3em] text-gold/90 uppercase block mb-3">01</span>
                 <h3 class="font-display text-xl sm:text-2xl tracking-[0.16em] text-offWhite uppercase mb-5">
                     Shabbos Catering
                 </h3>
@@ -195,12 +205,11 @@
 
             <!-- Offering 2: Private Chef Concierge -->
             <section class="text-center py-8 sm:py-12 reveal">
-                <span class="text-[11px] tracking-[0.3em] text-gold/90 uppercase block mb-3">02</span>
                 <h3 class="font-display text-xl sm:text-2xl tracking-[0.16em] text-offWhite uppercase mb-5">
                     Private Chef Concierge
                 </h3>
                 <p class="font-serif text-xl sm:text-2xl text-offWhite/90 leading-relaxed max-w-xl mx-auto font-normal">
-                    Bespoke in-home culinary experiences, multi-course plated dinners, and full kitchen management tailored to your preferences.
+                    In-home culinary experiences, multi-course plated dinners, summer BBQs, and full kitchen management tailored to your preferences.
                 </p>
             </section>
 
@@ -209,7 +218,6 @@
 
             <!-- Offering 3: Yom Tov Cooking -->
             <section class="text-center py-8 sm:py-12 reveal">
-                <span class="text-[11px] tracking-[0.3em] text-gold/90 uppercase block mb-3">03</span>
                 <h3 class="font-display text-xl sm:text-2xl tracking-[0.16em] text-offWhite uppercase mb-5">
                     Yom Tov Cooking
                 </h3>
@@ -230,7 +238,7 @@
 
             <!-- Section Heading -->
             <div class="text-center mb-14 reveal">
-                <p class="text-xs tracking-[0.35em] uppercase text-gold mb-3">Inquire</p>
+                <p class="text-sm sm:text-base tracking-[0.35em] uppercase text-gold font-normal mb-3">Inquire</p>
                 <h2 class="font-display text-2xl sm:text-3xl tracking-[0.16em] text-offWhite uppercase mb-4">
                     Plan Your Event
                 </h2>
@@ -245,7 +253,7 @@
                 Sign up for a free endpoint at https://formspree.io or https://web3forms.com
                 and replace the "#" in action="#" below with your unique endpoint URL.
             -->
-            <form id="inquiryForm" action="https://formspree.io/f/myejbjgn" method="POST" class="space-y-8 reveal" novalidate>
+            <form id="inquiryForm" action="#" method="POST" class="space-y-8 reveal" novalidate>
                 <!-- Full Name -->
                 <div>
                     <label for="fullName" class="block text-[11px] tracking-[0.22em] uppercase text-gold mb-2">
@@ -323,12 +331,16 @@
 
             <!-- Direct Contact & Copyright -->
             <div class="mt-24 pt-10 border-t border-gold/20 text-center space-y-4">
-                <div class="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-5 text-xs sm:text-sm tracking-[0.14em] font-light">
-                    <a href="tel:9175362289" class="text-offWhite hover:text-gold transition-colors">
+                <div class="flex flex-row flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs sm:text-sm tracking-[0.12em] font-light">
+                    <a href="tel:9175362289" class="text-offWhite hover:text-gold transition-colors whitespace-nowrap">
                         917-536-2289
                     </a>
-                    <span class="hidden sm:inline text-gold/60">|</span>
-                    <a href="mailto:Shlomo@kingsolomonevents.com" class="text-offWhite hover:text-gold transition-colors uppercase">
+                    <span class="text-gold/60">|</span>
+                    <a href="https://wa.me/19175362289" target="_blank" rel="noopener noreferrer" class="text-offWhite hover:text-gold transition-colors uppercase whitespace-nowrap">
+                        WhatsApp
+                    </a>
+                    <span class="text-gold/60">|</span>
+                    <a href="mailto:Shlomo@kingsolomonevents.com" class="text-offWhite hover:text-gold transition-colors uppercase whitespace-nowrap">
                         Shlomo@kingsolomonevents.com
                     </a>
                 </div>
